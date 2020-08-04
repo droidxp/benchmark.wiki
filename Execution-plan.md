@@ -28,8 +28,10 @@ Run the 102 pairs but each automated test case generation tool is only allowed t
 
 ------------------------------------------------------------------
 
-3º (A idéia é conhecer a taxa de detecção e de rastreabilidade)
+3º Discovery code coverage
 
-Usaremos todos os 10 pares da amostra menor
+Tests using all app pairs from small sample (10 pairs)
 
-Rodar em tempos de 1 min por 5x, 5 min por 5x, 10 min por 5x, por cada ferramenta.
+Execute Benchmark in 3 different times: 1, 5 and 10 minutes, each time for 5 times, with all test case generation tool.
+
+* python main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 300 600 -r 5
