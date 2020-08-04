@@ -20,7 +20,7 @@ Tests using just this app pair from small sample.
 
 1. P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
 
-Run this app pairs for 5 and 10 minutes. Each tool individually, just one time.
+Run this app pairs for 5 and 10 minutes. Each tool individually, just one time.(code coverage)
 
 * python main.py -tools monkey -t 300 600 -r 1
 * python main.py -tools droidbot -t 300 600 -r 1
