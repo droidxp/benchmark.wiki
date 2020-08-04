@@ -1,21 +1,30 @@
-1º (A idéia é verificar se as ferramentas estão ok)
+1º Check if tools are running in Benchmark
 
-Usaremos os pares da amostra menor
+Tests using app pairs from small sample.
 
-P2 (ruim de pegar)
-P4 (fácil de achar)
-P6 (ruim de achar)
-P9 (fácil de achar)
+P2 (org.pyload.android.client) - Can access the storage of mobile devices. Malware difficulty detect.
+P4 (com.content.ugly.meter) - Can take photos. Malware easy detect.
+P6 (com.northpark.beautycamera) - Can take photos. Malware difficulty detect.
+P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
 
-Rodar esses 4 pares por 5 minutos - Por Ferramenta (individualmente), somente 1x
+Run these 4 app pairs for 5 minutes. Each tool individually, just one time.
+
+* python main.py -tools monkey -t 300 -r 1
+* python main.py -tools droidbot -t 300 -r 1
+* python main.py -tools humanoid -t 300 -r 1  (start the service)
+* python main.py -tools droidmate -t 300 -r 1
+* python main.py -tools sapienz -t 300 -r 1
+* python main.py -tools stoat -t 300 -r 1
 
 ------------------------------------------------------------------
 
-2º (A idéia é detecção)
+2º Accuracy tools in detect the malicious apps
 
-Usaremos todos os 102 pares da amostra maior
+Execute Benchmark with 102 pair from the large sample.
 
-Rodar somente 1x por 1 minuto em cada uma das ferramentas.
+Run the 102 pairs but each automated test case generation tool is only allowed to run for one minute, and one time
+
+* python main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 -r 1
 
 ------------------------------------------------------------------
 
