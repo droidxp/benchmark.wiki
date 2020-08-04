@@ -2,10 +2,10 @@
 
 Tests using app pairs from small sample.
 
-P2 (org.pyload.android.client) - Can access the storage of mobile devices. Malware difficulty detect.
-P4 (com.content.ugly.meter) - Can take photos. Malware easy detect.
-P6 (com.northpark.beautycamera) - Can take photos. Malware difficulty detect.
-P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
+1. P2 (org.pyload.android.client) - Can access the storage of mobile devices. Malware difficulty detect.
+2. P4 (com.content.ugly.meter) - Can take photos. Malware easy detect.
+3. P6 (com.northpark.beautycamera) - Can take photos. Malware difficulty detect.
+4. P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
 
 Run these 4 app pairs for 5 minutes. Each tool individually, just one time.
 
