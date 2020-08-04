@@ -1,4 +1,4 @@
-1º Check if tools are running in Benchmark
+1º Check if tools are running in Benchmark (malware detect and code coverage)
 
 Tests using app pairs from small sample.
 
@@ -7,7 +7,7 @@ Tests using app pairs from small sample.
 3. P6 (com.northpark.beautycamera) - Can take photos. Malware difficulty detect.
 4. P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
 
-Run these 4 app pairs for 5 minutes. Each tool individually, just one time.
+Run these 4 app pairs for 5 minutes. Each tool individually, just one time.(malware detect)
 
 * python main.py -tools monkey -t 300 -r 1
 * python main.py -tools droidbot -t 300 -r 1
@@ -16,9 +16,22 @@ Run these 4 app pairs for 5 minutes. Each tool individually, just one time.
 * python main.py -tools sapienz -t 300 -r 1
 * python main.py -tools stoat -t 300 -r 1
 
+Tests using just this app pair from small sample.
+
+1. P9 (cz.romario.opensudoku) - Game apps. Malware easy detect.
+
+Run this app pairs for 5 and 10 minutes. Each tool individually, just one time.
+
+* python main.py -tools monkey -t 300 600 -r 1
+* python main.py -tools droidbot -t 300 600 -r 1
+* python main.py -tools humanoid -t 300 600 -r 1  (start the service)
+* python main.py -tools droidmate -t 300 600 -r 1
+* python main.py -tools sapienz -t 300 600 -r 1
+* python main.py -tools stoat -t 300 600 -r 1
+
 ------------------------------------------------------------------
 
-2º Accuracy tools in detect the malicious apps
+2º Accuracy tools in detect the malicious apps (from David Lo paper)
 
 Execute Benchmark with 102 pair from the large sample.
 
