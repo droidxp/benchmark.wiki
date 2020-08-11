@@ -9,12 +9,12 @@ Tests using app pairs from small sample.
 
 Run these 4 app pairs for 5 minutes. Each tool individually, just one time.(malware detect)
 
-* python main.py -tools monkey -t 300 -r 1
-* python main.py -tools droidbot -t 300 -r 1
-* python main.py -tools humanoid -t 300 -r 1  (start the service)
-* python main.py -tools droidmate -t 300 -r 1
-* python main.py -tools sapienz -t 300 -r 1
-* python main.py -tools stoat -t 300 -r 1
+* python3 main.py -tools monkey -t 300 -r 1
+* python3 main.py -tools droidbot -t 300 -r 1
+* python3 main.py -tools humanoid -t 300 -r 1  (start the service)
+* python3 main.py -tools droidmate -t 300 -r 1
+* python3 main.py -tools sapienz -t 300 -r 1
+* python3 main.py -tools stoat -t 300 -r 1
 
 Tests using just this app pair from small sample.
 
@@ -22,12 +22,12 @@ Tests using just this app pair from small sample.
 
 Run this app pairs for 5 and 10 minutes. Each tool individually, just one time.(code coverage)
 
-* python main.py -tools monkey -t 300 600 -r 1
-* python main.py -tools droidbot -t 300 600 -r 1
-* python main.py -tools humanoid -t 300 600 -r 1  (start the service)
-* python main.py -tools droidmate -t 300 600 -r 1
-* python main.py -tools sapienz -t 300 600 -r 1
-* python main.py -tools stoat -t 300 600 -r 1
+* python3 main.py -tools monkey -t 300 600 -r 1
+* python3 main.py -tools droidbot -t 300 600 -r 1
+* python3 main.py -tools humanoid -t 300 600 -r 1  (start the service)
+* python3 main.py -tools droidmate -t 300 600 -r 1
+* python3 main.py -tools sapienz -t 300 600 -r 1
+* python3 main.py -tools stoat -t 300 600 -r 1
 
 ------------------------------------------------------------------
 
@@ -37,7 +37,7 @@ Execute Benchmark with 102 pair from the large sample.
 
 Run the 102 pairs but each automated test case generation tool is only allowed to run for one minute, and one time
 
-* python main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 -r 1
+* python3 main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 -r 1
 
 ------------------------------------------------------------------
 
@@ -47,4 +47,4 @@ Tests using all app pairs from small sample (10 pairs)
 
 Execute Benchmark in 3 different times: 1, 5 and 10 minutes, each time for 5 times, with all test case generation tool.
 
-* python main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 300 600 -r 5
+* python3 main.py -tools monkey droidbot humanoid droidmate sapienz stoat -t 60 300 600 -r 5
